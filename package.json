@@ -1,0 +1,16 @@
+{
+  "name": "expense-telegram-bot",
+  "version": "1.0.0",
+  "description": "",
+  "main": "/script/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "node-cron": "^4.2.1",
+    "node-telegram-bot-api": "^0.67.0"
+  }
+}
